@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+google-generativeai
+python-dotenv
+tenacity
+requests
+numpy
+PyMuPDF
